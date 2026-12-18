@@ -301,8 +301,8 @@ element calls when an AMR mesh is provided to a libMesh mesh manager.
 
 ## amr_mesh_prism.exo
 
-This is a PRISM6 mesh of a two region geometry that is used to test prisms support, and prism adaptive mesh refinement
-support. When testing AMR connectivity, the unadapted mesh is stored in this repository and refined within XDG's 
+This is a PRISM6 mesh of a two region geometry that is used to test prism
+support (without and with AMR). When testing AMR connectivity, the unadapted mesh is stored in this repository and refined within XDG's 
 test suite as AMR connectivity is not stored in Exodus files.
 
 No geometry metadata is added to this mesh. It is used purely to test element to element ray traversal and find
@@ -337,8 +337,8 @@ element calls when an AMR mesh is provided to a libMesh mesh manager.
 
 ## amr_mesh_mixed.exo
 
-This is a mixed PRISM6/HEX8 mesh of a two region geometry that is used to test mixed element support, 
-and mixed element adaptive mesh refinement support. When testing AMR connectivity, the unadapted mesh 
+This is a mixed PRISM6/HEX8 mesh of a two region geometry that is used to test mixed element support
+ (without and with AMR). When testing AMR connectivity, the unadapted mesh 
 is stored in this repository and refined within XDG's test suite as AMR connectivity is not stored in 
 Exodus files.
 
